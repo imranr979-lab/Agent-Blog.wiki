@@ -3,6 +3,10 @@ Orchestrator-worker multi-agent blog writer (LangGraph, FastAPI, PostgreSQL) wit
 
 ![Workflow](https://raw.githubusercontent.com/imranr979-lab/Agent-Blog/main/Architecture/workflow.png)
 
+
+## Platform
+![Platform](https://raw.githubusercontent.com/imranr979-lab/Agent-Blog/main/Architecture/platform.png)
+
 - [Architecture](Architecture)
 - [Governance and Security](Governance-and-Security)
 - [Governed RAG](Governed-RAG)
