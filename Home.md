@@ -17,7 +17,7 @@ A governed multi-agent platform that researches a topic and writes a source-back
 
 **Who it is for.** Content, developer-relations and engineering teams that publish technical writing and need a repeatable, auditable process. It is also a reference implementation of production practices for agentic AI: governance, evaluation hooks, observability and infrastructure as code.
 
-![Workflow](https://raw.githubusercontent.com/imranr979-lab/Agent-Blog/main/Architecture/workflow.png)
+![Workflow](https://raw.githubusercontent.com/imranr979-lab/Agent-Blog/main/Architecture/overview.png)
 
 
 ## Platform
